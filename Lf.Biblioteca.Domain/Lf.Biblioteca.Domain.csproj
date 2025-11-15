@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Lf.Library.Domain">
+      <HintPath>..\..\..\Lf.Library\Lf.Library\dll\Lf.Library.Domain.dll</HintPath>
+    </Reference>
+    <Reference Include="Lf.Library.ResultPattern">
+      <HintPath>..\..\..\Lf.Library\Lf.Library\dll\Lf.Library.ResultPattern.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

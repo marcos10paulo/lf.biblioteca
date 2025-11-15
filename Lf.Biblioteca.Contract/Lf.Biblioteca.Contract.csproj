@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lf.Biblioteca.Domain\Lf.Biblioteca.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Lf.Library.Domain">
+      <HintPath>..\..\..\Lf.Library\Lf.Library\dll\Lf.Library.Domain.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
